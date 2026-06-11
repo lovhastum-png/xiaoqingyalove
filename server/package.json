@@ -1,0 +1,13 @@
+{
+  "name": "xiaoqingya-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "肖清雅应援小站 - AI 对话接口",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
